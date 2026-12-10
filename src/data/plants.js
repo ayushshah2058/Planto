@@ -1,0 +1,148 @@
+// Product catalogue. Prices are in Nepali Rupees (NRs).
+// `art` selects which SVG illustration PlantArt renders; swap for real photos via `image` when available.
+export const CATEGORIES = ['All', 'Indoor', 'Succulent', 'Air Purifying', 'Flowering'];
+
+export const plants = [
+  {
+    id: 'calathea-orbifolia',
+    name: 'Calathea Orbifolia',
+    category: 'Indoor',
+    price: 599,
+    rating: 4.8,
+    art: 'leafy',
+    potColor: '#e9e4df',
+    tag: 'Best Seller',
+    light: 'Indirect light',
+    water: 'Weekly',
+    description:
+      'Broad, striped leaves that fold up at night. A calm, graceful statement plant for living rooms and bedrooms.',
+  },
+  {
+    id: 'snake-plant',
+    name: 'Snake Plant',
+    category: 'Air Purifying',
+    price: 449,
+    rating: 4.9,
+    art: 'snake',
+    potColor: '#f1efe6',
+    tag: 'Low Care',
+    light: 'Low to bright',
+    water: 'Every 2-3 weeks',
+    description:
+      'Nearly unkillable and excellent at cleaning indoor air. Perfect for beginners and busy people.',
+  },
+  {
+    id: 'aloe-vera',
+    name: 'Aloe Vera',
+    category: 'Succulent',
+    price: 299,
+    rating: 4.7,
+    art: 'aloe',
+    potColor: '#7fd6c9',
+    tag: 'Popular',
+    light: 'Bright light',
+    water: 'Every 2 weeks',
+    description:
+      'A hardy succulent with soothing gel inside its thick leaves. Thrives on a sunny windowsill.',
+  },
+  {
+    id: 'monstera-deliciosa',
+    name: 'Monstera Deliciosa',
+    category: 'Indoor',
+    price: 899,
+    rating: 4.9,
+    art: 'monstera',
+    potColor: '#2a2a2a',
+    tag: 'Trending',
+    light: 'Bright indirect',
+    water: 'Weekly',
+    description:
+      'The iconic split-leaf plant. Grows bold and tropical, and makes any corner feel like a jungle.',
+  },
+  {
+    id: 'cactus-trio',
+    name: 'Mini Cactus',
+    category: 'Succulent',
+    price: 249,
+    rating: 4.5,
+    art: 'cactus',
+    potColor: '#e8833a',
+    tag: 'Desk Friendly',
+    light: 'Full sun',
+    water: 'Monthly',
+    description:
+      'A tiny, spiky desk companion that asks for almost nothing. Ideal for offices and study tables.',
+  },
+  {
+    id: 'peace-lily',
+    name: 'Peace Lily',
+    category: 'Flowering',
+    price: 549,
+    rating: 4.6,
+    art: 'lily',
+    potColor: '#d9d6cf',
+    tag: 'Flowering',
+    light: 'Low to medium',
+    water: 'Weekly',
+    description:
+      'Glossy dark leaves with elegant white blooms. One of the best plants for filtering indoor air.',
+  },
+  {
+    id: 'rubber-plant',
+    name: 'Rubber Plant',
+    category: 'Air Purifying',
+    price: 699,
+    rating: 4.6,
+    art: 'leafy',
+    potColor: '#b9c9b0',
+    tag: 'New',
+    light: 'Bright indirect',
+    water: 'Every 10 days',
+    description:
+      'Thick, deep-green leaves and an upright habit. Grows into a striking floor plant over time.',
+  },
+  {
+    id: 'agave-pot',
+    name: 'Agave Succulent',
+    category: 'Succulent',
+    price: 379,
+    rating: 4.4,
+    art: 'aloe',
+    potColor: '#f4f4f0',
+    tag: 'Modern',
+    light: 'Full sun',
+    water: 'Every 3 weeks',
+    description:
+      'Sculptural rosette with pointed leaves. Minimal, modern and very forgiving.',
+  },
+  {
+    id: 'money-plant',
+    name: 'Money Plant',
+    category: 'Air Purifying',
+    price: 199,
+    rating: 4.8,
+    art: 'snake',
+    potColor: '#c9a27a',
+    tag: 'Lucky',
+    light: 'Low to bright',
+    water: 'Weekly',
+    description:
+      'A trailing classic believed to bring good luck. Easy to grow in water or soil.',
+  },
+  {
+    id: 'orchid-white',
+    name: 'Phalaenopsis Orchid',
+    category: 'Flowering',
+    price: 1199,
+    rating: 4.7,
+    art: 'lily',
+    potColor: '#f3ece4',
+    tag: 'Premium',
+    light: 'Bright indirect',
+    water: 'Weekly',
+    description:
+      'Long-lasting, elegant blooms that make a thoughtful gift. Flowers for months with simple care.',
+  },
+];
+
+export const getPlant = (id) => plants.find((p) => p.id === id);

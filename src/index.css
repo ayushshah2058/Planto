@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-forest-900 font-sans text-white antialiased;
+    background-image:
+      radial-gradient(60rem 40rem at 80% -10%, rgba(107, 191, 69, 0.12), transparent 60%),
+      radial-gradient(50rem 40rem at -10% 40%, rgba(79, 154, 47, 0.1), transparent 60%);
+    background-attachment: fixed;
+  }
+  ::selection {
+    background: rgba(107, 191, 69, 0.4);
+  }
+}
+
+@layer components {
+  /* Glassmorphism */
+  .glass {
+    @apply border border-white/10 bg-white/[0.06] shadow-glass backdrop-blur-xl;
+  }
+  .glass-strong {
+    @apply border border-white/15 bg-white/10 shadow-glass backdrop-blur-2xl;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-white/60 px-5 py-2 text-sm font-medium text-white transition hover:border-leaf-400 hover:bg-leaf-400/10 hover:text-leaf-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-leaf-400;
+  }
+  .btn-solid {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-leaf-500 px-5 py-2 text-sm font-semibold text-forest-950 transition hover:bg-leaf-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-leaf-300 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .icon-btn {
+    @apply inline-flex h-9 w-9 items-center justify-center rounded-lg border border-white/30 text-white/90 transition hover:border-leaf-400 hover:text-leaf-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-leaf-400;
+  }
+  .input {
+    @apply w-full rounded-lg border border-white/15 bg-white/5 px-4 py-2.5 text-sm text-white placeholder-white/40 outline-none transition focus:border-leaf-400 focus:ring-1 focus:ring-leaf-400;
+  }
+  .container-x {
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
+  }
+}
+
+@keyframes floaty {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+.animate-floaty {
+  animation: floaty 5s ease-in-out infinite;
+}
+
+@keyframes toast-in {
+  from { opacity: 0; transform: translate(-50%, 12px); }
+  to { opacity: 1; transform: translate(-50%, 0); }
+}
+.animate-toast {
+  animation: toast-in 0.25s ease-out;
+}
+
+@media print {
+  body { background: #fff !important; color: #000 !important; }
+  .no-print { display: none !important; }
+  .print-sheet { background: #fff !important; color: #000 !important; border: none !important; box-shadow: none !important; backdrop-filter: none !important; }
+  .print-sheet * { color: #000 !important; border-color: #ccc !important; }
+}
